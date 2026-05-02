@@ -1,0 +1,13 @@
+# Binarios compilados
+/target/
+
+# Archivos de configuración de IDEs
+.vscode/
+.idea/
+
+# Archivos de entorno
+.env
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
